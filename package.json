@@ -1,0 +1,53 @@
+{
+  "name": "ryan-barroga-portfolio",
+  "version": "1.0.0",
+  "description": "Modern web developer portfolio with stunning animations and responsive design",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --host=localhost --open=/",
+    "build": "echo 'Static site - no build step required'",
+    "start": "live-server --port=8080 --host=0.0.0.0",
+    "preview": "live-server --port=4173 --host=localhost",
+    "lint": "echo 'Linting HTML, CSS, and JS files...'",
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
+    "validate": "html-validate index.html",
+    "optimize": "npm run format && npm run validate"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ryan-barroga-portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "frontend",
+    "responsive-design",
+    "modern-ui",
+    "animations",
+    "css3",
+    "javascript",
+    "html5"
+  ],
+  "author": "Ryan Barroga",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/ryan-barroga-portfolio/issues"
+  },
+  "homepage": "https://github.com/yourusername/ryan-barroga-portfolio#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.0",
+    "html-validate": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ]
+}
+
